@@ -1,0 +1,53 @@
+
+
+@media screen and (min-width: 420px) and (max-width: 768px) {
+    .topMainRes{
+        width: 80%;
+    }
+    .inpsDivRes{
+        margin-top: 15px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .grayDivRes{
+        height: 680px;
+        width: 90%;
+    }
+        .grayDivResTxt{
+        font-size: 15px;
+        line-height: 18px;
+    }
+}
+
+@media screen and (min-width: 250px) {
+    .resScrollImg{
+       width: clamp(50px, 20vw, 130px);
+    }
+    
+}
+
+@media screen and (min-width: 280px) and (max-width: 419px) {
+    .grayDivRes {
+        height: 680px;
+        width: 90%;
+    }
+    .grayDivResTxt{
+        font-size: 14px;
+        line-height: 18px;
+        margin-top: 10px;
+    }
+    .textResBu{
+        font-size: 13px;
+    }
+        .topMainRes{
+        width: 80%;
+    }
+    .inpsDivRes{
+        margin-top: 0px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .resScrollM{
+        overflow-y: auto;
+    }
+}

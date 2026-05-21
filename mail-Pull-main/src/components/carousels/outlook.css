@@ -1,0 +1,14 @@
+.outlook-input {
+  border: none;
+  border-bottom: 1px solid black;
+  width: 100%;
+  padding: 8px;
+  border-radius: 0px;
+}
+
+@media screen and (min-width: 300px) and (max-width:768px) {
+    .outlookRes{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
